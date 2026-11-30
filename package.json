@@ -36,7 +36,7 @@
         "@nixysoftware/tsconfig": "^2.0.0",
         "@tailwindcss/vite": "^4.1.12",
         "@testing-library/dom": "^10.4.0",
-        "@testing-library/jest-dom": "^7.0.0",
+        "@testing-library/jest-dom": "^8.0.0",
         "@testing-library/react": "^16.2.0",
         "@testing-library/user-event": "^14.6.0",
         "@trivago/prettier-plugin-sort-imports": "^6.0.0",
